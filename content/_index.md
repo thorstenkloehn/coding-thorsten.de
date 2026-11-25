@@ -1,5 +1,5 @@
 +++
-title = "coding-thorsten.de"
+title = "coding.thorsten.de"
 description = "Programmieren lernen und verstehen, Schritt für Schritt."
 +++
 
