@@ -1,1 +1,1 @@
-# coding.thorsten.de
+# coding-thorsten.de

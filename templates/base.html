@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% block title %}{{ config.title }}{% endblock title %}</title>
+  {% if current_url %}<link rel="canonical" href="{{ current_url }}">{% endif %}
   <meta name="description" content="{% block description %}{{ config.description }}{% endblock description %}">
   <link rel="stylesheet" href="{{ get_url(path='bootstrap/css/bootstrap.min.css') }}">
 </head>
