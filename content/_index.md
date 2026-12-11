@@ -29,3 +29,6 @@ Auf dieser Website lernst du Programmieren deshalb von Anfang an und Schritt fü
 - [JavaScript im MDN Web Docs](https://developer.mozilla.org/de/docs/Web/JavaScript): Verlässliche Referenz für JavaScript im Browser.
 - [Killt KI die Einstiegsjobs? (t3n)](https://t3n.de/news/killt-ki-die-einstiegsjobs-1686901/): Experten warnen, dass ohne Einstiegsjobs später erfahrene Fachkräfte fehlen.
 - [Stanford-Studie „Canaries in the Coal Mine?“ (englisch)](https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/): Zeigt, dass seit KI weniger junge Menschen in der Softwareentwicklung eingestellt werden.
+
+## Meine Git-Projekte
+* [Lernpath](https://github.com/thorstenkloehn/lernpath-template) ist eine Projektvorlage zum KI-gestützten Erstellen und Verwalten von Selbstlernkursen. Sie enthält einen didaktischen Standard-Workflow (wie Aufgaben, Lösungen und Überprüfungen) mit Automatisierungsskripten zum Aufsetzen und Rendern der Kursinhalte.
